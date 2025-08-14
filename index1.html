@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CU-AAT Online Score Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c64c86;
+      --text: #4b3e47;
+      --line: #e7d8e2;
+    }
+    body {
+      margin: 0;
+      font-family: "Sarabun", sans-serif;
+      background:
+        linear-gradient(0deg, rgba(255,255,255,0.88), rgba(255,255,255,0.88)),
+        radial-gradient(circle at 24px 24px, #f7e9f1 1px, transparent 1px);
+      background-size: 1.5rem 1.5rem, 1.5rem 1.5rem;
+      padding-bottom: 4rem;
+      color: var(--text);
+    }
+    .topbar { height: 10px; background: var(--primary); }
+    .page { max-width: 720px; margin: auto; padding: 0 18px; }
+    header { text-align: center; padding: 22px 0 4px; }
+    .title-1 { font-weight: 700; color: var(--primary); font-size: 1.8rem; }
+    .subtitle { color: #a27794; margin-top: .25rem; font-size: 1rem; }
+    .report { position: relative; margin-top: 18px; }
+    .flag { position: absolute; right: 0; top: -14px; font-size: 28px; }
+    h1 {
+      color: var(--primary);
+      font-size: 2rem;
+      margin: 10px 0 12px;
+      font-weight: 700;
+    }
+    .field { margin: 14px 0; }
+    .label { color: var(--primary); font-weight: 600; font-size: 1.05rem; margin-bottom: 6px; }
+    .value { font-size: 1.25rem; }
+    table {
+      width: 100%;
+      margin-top: 12px;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+    }
+    th, td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.05rem;
+    }
+    thead th {
+      color: var(--primary);
+      text-align: left;
+      font-weight: 700;
+    }
+    tbody td:last-child, thead th:last-child { text-align: right; }
+    tbody tr:nth-child(odd) { background: #faf6f9; }
+    tfoot td { background: #eee2eb; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="topbar"></div>
+  <div class="page">
+    <header>
+      <div class="title-1">CUATC Registration System</div>
+      <div class="subtitle">Chulalongkorn University Academic Testing Center</div>
+    </header>
+
+    <section class="report">
+      <div class="flag">🇹🇭</div>
+      <h1>CU-AAT Online Score Report</h1>
+
+      <div class="field">
+        <div class="label">Name</div>
+        <div class="value">Mr. Piyawat Tullayadechapa</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Citizen ID</div>
+        <div class="value">1409903631680</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Application No.</div>
+        <div class="value">6811016406</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Subject Code</div>
+        <div class="value">CU-AAT</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Test Date</div>
+        <div class="value">6 Jul 2025</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Valid thru</div>
+        <div class="value">6 Jul 2027</div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Part/Skill</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Math Section (55)</td>
+            <td>560</td>
+          </tr>
+          <tr>
+            <td>Verbal Section (55)</td>
+            <td>580</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>Total (110)</td>
+            <td>1140</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
